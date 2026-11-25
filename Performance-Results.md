@@ -1,0 +1,4 @@
+## Observations
+- The hash table stays under 1 µs per lookup at every size, while linear search grows from 30 µs to over 33,000 µs at 1,000,000 books.
+- Bubble sort took 2 seconds for 5,000 books. Because it is O(n²), 1,000,000 books would take about 22 hours, so it was not run at that size. Merge sort sorted 1,000,000 books in about 7 seconds.
+- For small sizes (1,000 items) Python's built-in list was faster than the custom queue and heap, because the list is implemented in C. As the data grows, the O(n) cost of list.pop(0) and sorted insertion takes over and the custom structures become much faster.
